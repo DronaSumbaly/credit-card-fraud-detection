@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.__pycache__models/
+outputs/
+.env
+data/creditcard.csv
