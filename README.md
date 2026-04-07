@@ -4,6 +4,7 @@
 ![ML](https://img.shields.io/badge/ML-XGBoost%20%7C%20RandomForest%20%7C%20LR-orange)
 ![Streamlit](https://img.shields.io/badge/App-Streamlit-red?logo=streamlit)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DronaSumbaly/credit-card-fraud-detection/blob/main/notebooks/fraud_detection.ipynb)
 
 > A machine learning pipeline to detect fraudulent credit card transactions — built as a BTech 3rd Year Mini Project.
 
@@ -153,12 +154,10 @@ Save best model → Streamlit App
 
 ## 👨‍🎓 Author
 
-**[Your Name]**
-BTech CSE — 3rd Year
-[Your College Name]
+**Drona Sumbaly**
+BTech CSE/AIML — 3rd Year
 
-- GitHub: [@your_username](https://github.com/your_username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- GitHub: [DronaSumbaly](https://github.com/DronaSumbaly)
 
 ---
 
